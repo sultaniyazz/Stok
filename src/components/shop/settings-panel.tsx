@@ -111,7 +111,7 @@ function ProfileSettings({
         <div className="settings-form-rows">
           <label className="settings-row">
             <span>Do‘kon nomi</span>
-            <input name="name" required maxLength={100} defaultValue={s?.name ?? "DO‘KON B2"} />
+            <input name="name" required maxLength={100} defaultValue={s?.name ?? "Stok"} />
           </label>
           <label className="settings-row">
             <span>Telefon raqami</span>

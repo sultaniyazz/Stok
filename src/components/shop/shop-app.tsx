@@ -481,7 +481,7 @@ function ShopApp({
               />
             ) : view === "reports" ? (
               owner ? (
-                <ReportsPanel shop={data?.settings?.name ?? "DO‘KON B2"} />
+                <ReportsPanel shop={data?.settings?.name ?? "Stok"} />
               ) : (
                 <OwnerOnly />
               )

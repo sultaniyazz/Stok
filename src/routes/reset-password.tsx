@@ -6,9 +6,9 @@ import { supabase } from "@/integrations/supabase/client";
 export const Route = createFileRoute("/reset-password")({
   head: () => ({
     meta: [
-      { title: "Yangi parol · DO‘KON B2" },
+      { title: "Yangi parol · Stok" },
       { name: "description", content: "Hisobingiz uchun yangi parol o‘rnating." },
-      { property: "og:title", content: "Yangi parol · DO‘KON B2" },
+      { property: "og:title", content: "Yangi parol · Stok" },
       { property: "og:description", content: "Hisobingiz uchun yangi parol o‘rnating." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

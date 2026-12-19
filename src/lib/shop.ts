@@ -204,12 +204,12 @@ export const titles: Record<View, string> = {
 };
 export const routeHead = (title: string) => ({
   meta: [
-    { title: `${title} · STOK` },
+    { title: `${title} · Stok` },
     {
       name: "description",
       content: "Ombor, mijozlar va nasiya to‘lovlarini bir joyda boshqaring.",
     },
-    { property: "og:title", content: `${title} · DO‘KON B2` },
+    { property: "og:title", content: `${title} · Stok` },
     { property: "og:description", content: "Do‘koningiz uchun sodda va ishonchli boshqaruv." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },

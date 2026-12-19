@@ -137,7 +137,7 @@ export function SmsSettings({ onDone }: { onDone: (text: string) => void }) {
       customer: "Ali Valiyev",
       phone: "998901234567",
       product: "Samsung A55",
-      shop: "DO‘KON B2",
+      shop: "Stok",
       amount: 1250000,
       due: tashkentClock(new Date(Date.now() + 86400000)).day,
       cancelled: false,

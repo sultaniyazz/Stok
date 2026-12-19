@@ -50,7 +50,7 @@ export function Receipt({ sale, settings }: { sale: Loan; settings: ShopSettings
         <span>SOTUV CHEKI</span>
       </div>
       <div ref={ref}>
-        <h2>{settings?.name ?? "DO‘KON B2"}</h2>
+        <h2>{settings?.name ?? "Stok"}</h2>
         {settings?.phone && <small>{settings.phone}</small>}
         {settings?.address && <small>{settings.address}</small>}
         <small>

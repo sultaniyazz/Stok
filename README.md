@@ -1,4 +1,4 @@
-# DO‘KON B2
+# Stok
 
 Ombor, mijozlar va nasiya to‘lovlarini boshqarish ilovasi. SMS eslatmalar Eskiz orqali yuboriladi.
 

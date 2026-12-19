@@ -11,7 +11,7 @@ export function ShopSkeleton() {
           <span className="brand">
             <img className="brand-symbol" src="/favicon.svg" alt="" />
             <span>
-              DO‘KON <b>B2</b>
+              Stok
               <small>OMBOR VA SOTUV</small>
             </span>
           </span>
