@@ -257,7 +257,7 @@ function ShopApp({
     update();
     const id = window.setInterval(update, 60000);
     return () => window.clearInterval(id);
-  }, [data?.settings.autoDark]);
+  }, [data?.settings.autoDark, setDark]);
   // Fetch the other sections' code shortly after the first screen, so opening one never waits on the network.
 
   // A seller sells and takes payments; stock, prices, reports and cancelling stay with the owner. The database enforces the same split.

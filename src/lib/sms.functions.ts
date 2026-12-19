@@ -22,7 +22,7 @@ export const getSmsState = createServerFn({ method: "POST" })
   });
 export const connectSms = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((v: unknown) => smsConfigSchema.parse(v))
+  .validator((v: unknown) => smsConfigSchema.parse(v))
   .handler(async ({ data, context }) => {
     const who = await shopOf(context.supabase);
     return who.owner ? connect(who.shopId, data) : OWNER_ONLY;
@@ -35,14 +35,14 @@ export const disconnectSms = createServerFn({ method: "POST" })
   });
 export const saveSmsAutomation = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((v: unknown) => z.object({ automation: automationSchema }).parse(v))
+  .validator((v: unknown) => z.object({ automation: automationSchema }).parse(v))
   .handler(async ({ data, context }) => {
     const who = await shopOf(context.supabase);
     return who.owner ? saveAutomation(who.shopId, data.automation) : OWNER_ONLY;
   });
 export const sendTestSms = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((v: unknown) =>
+  .validator((v: unknown) =>
     z
       .object({ phone: z.string().regex(/^998\d{9}$/), message: z.string().trim().min(1).max(600) })
       .parse(v),
@@ -53,7 +53,7 @@ export const sendTestSms = createServerFn({ method: "POST" })
   });
 export const sendSmsReminder = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((v: unknown) => z.object({ loanId: z.string().uuid() }).parse(v))
+  .validator((v: unknown) => z.object({ loanId: z.string().uuid() }).parse(v))
   .handler(async ({ data, context }) => {
     const who = await shopOf(context.supabase);
     return sendReminder(who.shopId, data.loanId);

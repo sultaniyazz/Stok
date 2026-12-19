@@ -46,14 +46,7 @@ export function SmsSettings({ onDone }: { onDone: (text: string) => void }) {
   const saved = query.data?.automation;
   useEffect(() => {
     if (saved) setDraft(saved);
-  }, [
-    saved?.enabled,
-    saved?.sendTime,
-    saved?.daysBefore.join(","),
-    saved?.overdueEvery,
-    saved?.minBalance,
-    saved?.template,
-  ]);
+  }, [saved]);
 
   const action = useMutation({
     mutationFn: async (v: Action): Promise<string> => {
