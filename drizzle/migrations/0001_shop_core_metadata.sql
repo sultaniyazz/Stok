@@ -1,0 +1,1 @@
+comment on table public.shops is 'Do‘kon sozlamalari va SMS ulanish holati';

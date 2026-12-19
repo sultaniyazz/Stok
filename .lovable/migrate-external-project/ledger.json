@@ -1,0 +1,68 @@
+{
+  "source": "code-archive (eskiz-sms-notifications-main.zip)",
+  "capabilities": [
+    {
+      "capability": "code: TanStack Start shop and SMS application",
+      "source": "archive src/, package.json and configuration",
+      "outcome": "preserve and run in this project",
+      "status": "pending",
+      "next_action": "copy source without environment secrets, install dependencies and check the preview"
+    },
+    {
+      "capability": "schema: shops, members, inventory, customers, sales, payments and SMS",
+      "source": "drizzle/migrations/0000_shop_core.sql",
+      "outcome": "move to Lovable Cloud",
+      "status": "pending",
+      "next_action": "verify the migration and access rules against the running app"
+    },
+    {
+      "capability": "records: existing shop and user data",
+      "source": "no record export in archive",
+      "outcome": "pending user export",
+      "status": "blocked",
+      "next_action": "request CSV or JSON application-table and user exports after preview"
+    },
+    {
+      "capability": "auth: email/password, Google and Lovable",
+      "source": "src/routes/auth.tsx and Supabase auth integration",
+      "outcome": "preserve through Lovable Cloud",
+      "status": "pending",
+      "next_action": "verify sign-up, sign-in and protected screens"
+    },
+    {
+      "capability": "authorization: per-shop member access",
+      "source": "schema migration and shop API code",
+      "outcome": "preserve per-shop isolation",
+      "status": "pending",
+      "next_action": "inspect policies and verify a representative protected flow"
+    },
+    {
+      "capability": "external provider: Eskiz.uz SMS",
+      "source": "src/lib/eskiz.server.ts and SMS settings",
+      "outcome": "preserve without exposing credentials",
+      "status": "pending",
+      "next_action": "check implementation; live delivery requires the user's Eskiz credentials"
+    },
+    {
+      "capability": "public endpoint and schedule: SMS reminders",
+      "source": "src/routes/api/public/hooks/sms-reminders.ts and migration",
+      "outcome": "preserve reminder endpoint and schedule",
+      "status": "pending",
+      "next_action": "verify caller authentication and scheduled configuration"
+    },
+    {
+      "capability": "uploaded files and storage",
+      "source": "no uploaded file export detected",
+      "outcome": "nothing to migrate",
+      "status": "accepted",
+      "next_action": "none"
+    },
+    {
+      "capability": "verification",
+      "source": "project checks, tests and browser preview",
+      "outcome": "verify imported app and identify unfinished behavior",
+      "status": "pending",
+      "next_action": "run checks and exercise key screens"
+    }
+  ]
+}

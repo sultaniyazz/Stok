@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797690906934,
+      "tag": "0000_shop_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797692305710,
+      "tag": "0001_shop_core_metadata",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797780000000,
+      "tag": "0002_members_guard_customers_list",
+      "breakpoints": true
+    }
+  ]
+}
